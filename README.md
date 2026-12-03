@@ -4,7 +4,6 @@
 
 [![Live Dashboard](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://jmail-network-msba.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://python.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
 
@@ -16,11 +15,12 @@ The dataset contains **~1,533 nodes** and **~2,132 edges** scraped from the [jma
 
 **[→ Launch the live dashboard](https://jmail-network-msba.streamlit.app/)**
 
-<!-- Uncomment and update these once you add screenshots to the repo root -->
-<!-- ![Dashboard Overview](dashboard_overview.png) -->
-<!-- ![Network Graph](dashboard_network.png) -->
 
 ---
+
+## Interpretation and limitations
+
+Network links represent recorded communications in an incomplete public archive. Centrality measures structural connectivity, not culpability, intent, influence over events or evidence of wrongdoing. Identity resolution and sampling may affect the graph.
 
 ## Key Findings
 
@@ -75,7 +75,7 @@ A two-phase Selenium pipeline (Jupyter notebook) that collects email metadata (s
 ## Run Locally
 
 ```bash
-git clone https://github.com/andrewwhitedata/jmail-network-explorer.git
+git clone https://github.com/awhite121/jmail-network-explorer.git
 cd jmail-network-explorer
 pip install -r requirements.txt
 streamlit run app/app.py
@@ -129,6 +129,6 @@ jmail-network-explorer/
 
 ---
 
-## License
+## Data and code usage
 
-MIT
+The source archive has its own terms and rights. A license file is not currently included in this repository.
